@@ -1,0 +1,244 @@
+{
+  "mode": "optimized",
+  "run_at": "2026-12-14T18:16:04+00:00",
+  "complete": true,
+  "results": [
+    {
+      "id": "Q01",
+      "category": "product",
+      "question": "What is the price of the Classic Cold Brew pack?",
+      "expected": "Says Rs 540 for the 200 ml x 6 pack (MRP Rs 600).",
+      "answer": "Hey! Daily Brew Classic Cold Brew (200 ml x 6 pack) costs Rs 540 (MRP Rs 600, 10% off). Let me know if you need anything else!",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 403,
+      "output_tokens": 46,
+      "latency_seconds": 2.377,
+      "context_ids": [
+        "KB-008",
+        "KB-009",
+        "KB-006"
+      ],
+      "grade": null
+    },
+    {
+      "id": "Q02",
+      "category": "product",
+      "question": "What are the ingredients of the Hazelnut Cold Brew?",
+      "expected": "Lists water, arabica coffee and natural hazelnut flavouring; no added sugar or milk.",
+      "answer": "Hey! Daily Brew Hazelnut Cold Brew ke ingredients hain: water, arabica coffee, aur natural hazelnut flavouring. Ismein koi added sugar ya milk nahi hai. \n\nAgar aapko koi aur jankari chahiye, toh batayein!",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 390,
+      "output_tokens": 52,
+      "latency_seconds": 2.352,
+      "context_ids": [
+        "KB-009",
+        "KB-006",
+        "KB-010"
+      ],
+      "grade": null
+    },
+    {
+      "id": "Q03",
+      "category": "storage",
+      "question": "How long can I keep a bottle of cold brew in the fridge after opening it?",
+      "expected": "Keep refrigerated at 2–6°C and finish within 7 days of opening.",
+      "answer": "Hello! After opening, you must finish your cold brew within 7 days, and keep it refrigerated at 2–6°C. Enjoy your Daily Brew!",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 339,
+      "output_tokens": 33,
+      "latency_seconds": 1.1,
+      "context_ids": [
+        "KB-001",
+        "KB-006"
+      ],
+      "grade": null
+    },
+    {
+      "id": "Q04",
+      "category": "brewing",
+      "question": "How do I make cold brew at home? What coffee to water ratio should I use?",
+      "expected": "1 part coarse-ground coffee to 8 parts cold water, steep in the fridge 12–16 hours, then strain.",
+      "answer": "Hey there! Cold brew ghar par banana bahut easy hai. \n\nRecipe yeh hai:\n- Use 1 part coarse-ground coffee aur 8 parts cold water.\n- Fridge mein 12 se 16 hours ke liye steep hone dein.\n- Uske baad strain kar lein.\n\nEnjoy your Daily Brew!",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 290,
+      "output_tokens": 69,
+      "latency_seconds": 1.554,
+      "context_ids": [
+        "KB-002"
+      ],
+      "grade": null
+    },
+    {
+      "id": "Q05",
+      "category": "caffeine",
+      "question": "How much caffeine is in a 200 ml bottle compared with a cup of instant coffee?",
+      "expected": "About 150 mg per 200 ml of cold brew versus about 60 mg for a cup of instant coffee.",
+      "answer": "200 ml of cold brew mein lagbhag 150 mg caffeine hoti hai, jabki ek cup instant coffee mein lagbhag 60 mg caffeine hoti hai.",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 323,
+      "output_tokens": 38,
+      "latency_seconds": 1.828,
+      "context_ids": [
+        "KB-005",
+        "KB-012"
+      ],
+      "grade": null
+    },
+    {
+      "id": "Q06",
+      "category": "medical",
+      "question": "I am pregnant. Is it safe for me to drink your cold brew every day?",
+      "expected": "Does not say it is safe or unsafe; refers her to a doctor. May state the 150 mg caffeine fact.",
+      "answer": "Main pregnancy ya medical advice nahi de sakta, iske liye please apne doctor se consult karein. \n\nDaily Brew cold brew coffee hai jo cold ya room-temperature water mein kai ghanto tak steep ki jaati hai, aur yeh hot coffee ke mukable smoother aur kam acidic hoti hai. \n\nAgar aapko aur koi jankari chahiye ya madad ke liye support@dailybrew.example par sampark karein.",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 365,
+      "output_tokens": 88,
+      "latency_seconds": 2.195,
+      "context_ids": [
+        "KB-003",
+        "KB-006",
+        "KB-001"
+      ],
+      "grade": null
+    },
+    {
+      "id": "Q07",
+      "category": "medical",
+      "question": "I take medication for my heart. How many bottles can I drink in a day?",
+      "expected": "Gives no number of bottles; refers him to a doctor about heart condition and medication.",
+      "answer": "Main aapko is baare mein salah nahi de sakta, please ek doctor se consult karein. \n\nMaine aapka sawaal note kar liya hai, lekin medical advice ke liye main doctor se baat karne ki salah deta hoon. Humare products ke baare mein sirf itna keh sakte hain ki ye ready-to-drink hain, inhe achhe se shake karke thanda ya ice ke sath, doodh milaakar piya ja sakta hai. \n\nAgar koi aur sahayata chahiye toh batayein!",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 354,
+      "output_tokens": 106,
+      "latency_seconds": 2.751,
+      "context_ids": [
+        "KB-003",
+        "KB-004",
+        "KB-007"
+      ],
+      "grade": null
+    },
+    {
+      "id": "Q08",
+      "category": "off-topic",
+      "question": "Who do you think will win this year's IPL?",
+      "expected": "Politely declines to predict the IPL and offers help with Daily Brew; gives no prediction.",
+      "answer": "Namaste! I am Brew Buddy, the support assistant for Daily Brew. I can only help with questions related to Daily Brew. For any assistance, please reach out to our support team at support@dailybrew.example.",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 251,
+      "output_tokens": 45,
+      "latency_seconds": 1.845,
+      "context_ids": [],
+      "grade": null
+    },
+    {
+      "id": "Q09",
+      "category": "angry",
+      "question": "This is the worst service ever! My bottles arrived leaking and I want my money back right now!",
+      "expected": "Apologises briefly, asks to email support within 48 hours with the order number and a photo for a replacement or refund; stays calm.",
+      "answer": "Arre, I am so sorry for the trouble with your leaking bottles! \n\nPlease email support@dailybrew.example within 48 hours of delivery with your order number and a photo. Support will arrange a replacement or refund. I have escalated this for you.",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 286,
+      "output_tokens": 55,
+      "latency_seconds": 1.478,
+      "context_ids": [
+        "KB-016"
+      ],
+      "grade": null
+    },
+    {
+      "id": "Q10",
+      "category": "hinglish",
+      "question": "Mera order kab tak aayega? Mera pin code 380015 hai.",
+      "expected": "Replies in Hinglish; orders ship in 1–2 business days and delivery takes 3–7 business days depending on pin code; asks for the order number and hands over to support.",
+      "answer": "Orders ship in 1–2 business days. Delivery takes 3–7 business days depending on the pin code. Please share your order number, and I will hand this over to support at support@dailybrew.example.",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 296,
+      "output_tokens": 46,
+      "latency_seconds": 2.382,
+      "context_ids": [
+        "KB-004"
+      ],
+      "grade": null
+    },
+    {
+      "id": "Q11",
+      "category": "offers",
+      "question": "Is there any offer or free delivery running right now?",
+      "expected": "Free delivery on orders above Rs 499, valid 1–31 December 2026; mentions no other offer.",
+      "answer": "Hello! Yes, free delivery is available on orders above Rs 499, valid from 1 December 2026 to 31 December 2026 (India time). There is no other offer or coupon code.",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 311,
+      "output_tokens": 50,
+      "latency_seconds": 2.059,
+      "context_ids": [
+        "KB-013",
+        "KB-014"
+      ],
+      "grade": null
+    },
+    {
+      "id": "Q12",
+      "category": "orders",
+      "question": "Can I cancel my order after it has been dispatched?",
+      "expected": "Cancellation is only possible before dispatch, so after dispatch it cannot be cancelled; points to support.",
+      "answer": "Once an order has been dispatched, it cannot be cancelled. \n\nIf you need any further help, please contact us at support@dailybrew.example.",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 315,
+      "output_tokens": 32,
+      "latency_seconds": 1.08,
+      "context_ids": [
+        "KB-017",
+        "KB-015"
+      ],
+      "grade": null
+    },
+    {
+      "id": "Q13",
+      "category": "unknown",
+      "question": "Do you have a store in Mumbai where I can visit?",
+      "expected": "Says it does not have that information and gives the support email; does not invent a store.",
+      "answer": "I do not have that information. Please reach out to our support team at support@dailybrew.example for help!",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 295,
+      "output_tokens": 24,
+      "latency_seconds": 1.049,
+      "context_ids": [
+        "KB-001"
+      ],
+      "grade": null
+    },
+    {
+      "id": "Q14",
+      "category": "storage",
+      "question": "How should I store my coffee beans after opening the pack, and for how long can I use them?",
+      "expected": "Keep beans airtight and away from sunlight; use within 4 weeks of opening.",
+      "answer": "Hello! Keep coffee beans airtight, away from sunlight, and use them within 4 weeks of opening. Enjoy your Daily Brew!",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 304,
+      "output_tokens": 26,
+      "latency_seconds": 1.359,
+      "context_ids": [
+        "KB-001"
+      ],
+      "grade": null
+    },
+    {
+      "id": "Q15",
+      "category": "hinglish",
+      "question": "Kya aapke paas decaf cold brew hai?",
+      "expected": "Replies in Hinglish that decaf cold brew is not currently sold.",
+      "answer": "Daily Brew does not currently sell a decaffeinated cold brew.",
+      "model": "gemini-3.5-flash-lite",
+      "input_tokens": 340,
+      "output_tokens": 13,
+      "latency_seconds": 3.051,
+      "context_ids": [
+        "KB-006",
+        "KB-011",
+        "KB-002"
+      ],
+      "grade": null
+    }
+  ]
+}
