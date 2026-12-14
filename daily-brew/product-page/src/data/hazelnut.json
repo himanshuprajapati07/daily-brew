@@ -1,0 +1,70 @@
+{
+  "id": "hazelnut",
+  "name": "Daily Brew Hazelnut Cold Brew",
+  "shortName": "Hazelnut",
+  "tagline": "Our slow steeped coffee with a warm, nutty finish.",
+  "pack": "200 ml × 6 pack",
+  "price": 594,
+  "mrp": 660,
+  "color": "#8a5a2b",
+  "note": "Natural hazelnut",
+  "benefits": [
+    {
+      "title": "Nutty finish",
+      "text": "Hazelnut flavour without any syrup."
+    },
+    {
+      "title": "Ready to drink",
+      "text": "No machine, no mixing. Open and pour."
+    },
+    {
+      "title": "No added sugar",
+      "text": "Flavoured, not sweetened."
+    }
+  ],
+  "ingredients": [
+    "Water",
+    "Arabica coffee",
+    "Natural hazelnut flavouring"
+  ],
+  "serving": [
+    "Shake the bottle well.",
+    "Pour over a glass full of ice, or drink chilled from the bottle.",
+    "Add milk to taste. No water needed."
+  ],
+  "faqs": [
+    {
+      "q": "Do I need to refrigerate it?",
+      "a": "Yes. Keep it refrigerated and finish an opened bottle within 7 days."
+    },
+    {
+      "q": "How much caffeine is in a bottle?",
+      "a": "About 150 mg per 200 ml bottle."
+    },
+    {
+      "q": "Do I need to dilute it?",
+      "a": "No. It is ready to drink."
+    },
+    {
+      "q": "I have a nut allergy. Can I drink it?",
+      "a": "Check the label and ask your doctor before drinking."
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Sample reviewer D",
+      "rating": 5,
+      "text": "Tastes like dessert without being sweet."
+    },
+    {
+      "name": "Sample reviewer E",
+      "rating": 4,
+      "text": "Lovely aroma, great with oat milk."
+    },
+    {
+      "name": "Sample reviewer F",
+      "rating": 4,
+      "text": "Flavour is gentle, which I like."
+    }
+  ]
+}

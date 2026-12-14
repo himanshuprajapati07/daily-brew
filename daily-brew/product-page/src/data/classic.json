@@ -1,0 +1,69 @@
+{
+  "id": "classic",
+  "name": "Daily Brew Classic Cold Brew",
+  "shortName": "Classic",
+  "tagline": "Slow steeped, smooth and ready when you are.",
+  "pack": "200 ml × 6 pack",
+  "price": 540,
+  "mrp": 600,
+  "color": "#5b3420",
+  "note": "100% arabica",
+  "benefits": [
+    {
+      "title": "Smooth taste",
+      "text": "Cold steeping gives a rounder, less sharp cup."
+    },
+    {
+      "title": "Ready to drink",
+      "text": "No machine, no mixing. Open and pour."
+    },
+    {
+      "title": "No added sugar",
+      "text": "Just water and coffee in the bottle."
+    }
+  ],
+  "ingredients": [
+    "Water",
+    "Arabica coffee"
+  ],
+  "serving": [
+    "Shake the bottle well.",
+    "Pour over a glass full of ice, or drink chilled from the bottle.",
+    "Add milk to taste. No water needed."
+  ],
+  "faqs": [
+    {
+      "q": "Do I need to refrigerate it?",
+      "a": "Yes. Keep it refrigerated and finish an opened bottle within 7 days."
+    },
+    {
+      "q": "How much caffeine is in a bottle?",
+      "a": "About 150 mg per 200 ml bottle."
+    },
+    {
+      "q": "Do I need to dilute it?",
+      "a": "No. It is ready to drink."
+    },
+    {
+      "q": "Does it contain milk or sugar?",
+      "a": "No. Add either one to taste."
+    }
+  ],
+  "reviews": [
+    {
+      "name": "Sample reviewer A",
+      "rating": 5,
+      "text": "Smooth over ice and not bitter."
+    },
+    {
+      "name": "Sample reviewer B",
+      "rating": 4,
+      "text": "Handy for early classes. I add a splash of milk."
+    },
+    {
+      "name": "Sample reviewer C",
+      "rating": 4,
+      "text": "Good strength. I would like a larger bottle."
+    }
+  ]
+}

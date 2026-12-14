@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "title": "December offer",
+  "message": "Free delivery on orders above ₹499.",
+  "startDate": "2026-12-01",
+  "endDate": "2026-12-31",
+  "timeZone": "Asia/Kolkata"
+}
